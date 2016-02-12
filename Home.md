@@ -7,6 +7,7 @@
 
 ## Imágenes de Fondo
 - [Unsplash: The Startup Collection](https://unsplash.com/collections/202/the-startup-collection)
+- [Unsplash: Landing Page Ideas](https://unsplash.com/collections/421/landing-page-ideas)
 
 ## Temas para Jekyll
 - [end2end](https://github.com/nandomoreirame/end2end)
